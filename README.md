@@ -1,4 +1,4 @@
-# 🎓 College / School Management — **Public Showcase**
+# 🎓 College / School Management — **Public Showcase (under development)**
 
 <p align="center">
   <a href="https://college-management-frontend-beryl.vercel.app/dashboard"><img alt="Live Demo" src="https://img.shields.io/badge/Live%20Demo-Open-22c55e?style=for-the-badge"></a>
